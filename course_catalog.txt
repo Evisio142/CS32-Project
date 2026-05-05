@@ -1,0 +1,131 @@
+
+CS181|Machine Learning|data,algorithms,programming,analysis
+ANTHRO205|Archaeological Science|archaeology,science,analysis,methods
+NEURO120|Cognitive Neuroscience|brain,behavior,neuroscience,biology
+STAT110|Probability|statistics,data,math
+CS50|Introduction to Computer Science|programming,algorithms,data,problem-solving
+CS109A|Introduction to Data Science|data,statistics,programming,analysis
+CS124|Data Structures and Algorithms|algorithms,data,programming,software
+CS171|Visualization|data,design,visualization,analysis
+CS182|Artificial Intelligence|algorithms,data,programming,intelligence
+ANTHRO120|Human Evolution|anthropology,evolution,biology,history
+ANTHRO130|Archaeological Methods|archaeology,methods,fieldwork,history
+CS105|Introduction to Software Engineering|programming,software,design,problem-solving
+CS136|Economics and Computation|economics,algorithms,data,math
+CS141|Computing Hardware|computer science,systems,engineering,technology
+CS143|Computer Networks|systems,technology,programming,software
+CS145|Computer Architecture|systems,hardware,engineering,programming
+CS148|Design of Operating Systems|systems,software,programming,engineering
+CS152|Programming Languages|programming,software,languages,logic
+CS161|Algorithms|algorithms,math,problem-solving,analysis
+CS165|Data Systems|data,systems,programming,databases
+CS175|Computer Graphics|design,visualization,programming,geometry
+CS179|Design of Useful and Usable Interactive Systems|design,technology,user experience,software
+CS187|Computational Linguistics|language,data,algorithms,analysis
+CS189|Autonomous Robots|robotics,programming,engineering,intelligence
+CS190|Advanced Machine Learning|data,algorithms,programming,intelligence
+CS191|Privacy and Technology|technology,ethics,policy,systems
+CS195|Computational Biology|biology,data,programming,analysis
+STAT100|Introduction to Statistics|statistics,data,analysis,math
+STAT102|Introduction to Quantitative Methods|statistics,data,math,analysis
+STAT111|Introduction to Statistical Inference|statistics,data,analysis,math
+STAT120|Design of Experiments|statistics,methods,data,analysis
+STAT123|Applied Regression Analysis|statistics,data,analysis,modeling
+STAT131|Time Series Analysis|statistics,data,modeling,analysis
+STAT139|Linear Models|statistics,math,analysis,modeling
+STAT149|Generalized Linear Models|statistics,data,modeling,analysis
+STAT160|Bayesian Statistics|statistics,probability,data,modeling
+STAT170|Introduction to Stochastic Processes|statistics,probability,math,modeling
+STAT180|Data Science for Social Good|data,statistics,policy,analysis
+STAT185|Statistical Machine Learning|statistics,data,algorithms,programming
+ANTHRO101|Introduction to Archaeology|archaeology,history,methods,anthropology
+ANTHRO110|World Prehistory|archaeology,history,anthropology,evolution
+ANTHRO115|Ancient Civilizations|archaeology,history,culture,analysis
+ANTHRO125|Human Origins|anthropology,evolution,biology,history
+ANTHRO135|Material Culture|anthropology,archaeology,culture,objects
+ANTHRO140|Archaeology of Food|archaeology,food,culture,science
+ANTHRO145|Bioarchaeology|archaeology,biology,bones,science
+ANTHRO150|Archaeology of Central Asia|archaeology,history,fieldwork,culture
+ANTHRO155|Pastoralism and Mobility|anthropology,archaeology,mobility,history
+ANTHRO160|Ancient DNA and Human History|archaeology,biology,science,analysis
+ANTHRO165|Archaeological Ethics|archaeology,ethics,policy,culture
+ANTHRO170|Museum Anthropology|anthropology,museums,culture,objects
+ANTHRO175|Digital Archaeology|archaeology,data,technology,methods
+ANTHRO180|Environmental Archaeology|archaeology,environment,science,analysis
+ANTHRO190|Anthropological Theory|anthropology,theory,culture,analysis
+NEURO80|Neurobiology of Behavior|brain,behavior,neuroscience,biology
+NEURO100|Foundations of Neuroscience|brain,neuroscience,biology,science
+NEURO105|Systems Neuroscience|brain,behavior,neuroscience,systems
+NEURO110|Cellular Neuroscience|brain,cells,neuroscience,biology
+NEURO115|Neurobiology of Learning and Memory|brain,behavior,memory,neuroscience
+NEURO125|Decision Making and the Brain|brain,behavior,decision-making,analysis
+NEURO130|Perception and Cognition|brain,behavior,cognition,neuroscience
+NEURO135|Developmental Neuroscience|brain,development,biology,neuroscience
+NEURO140|Computational Neuroscience|brain,data,modeling,programming
+NEURO145|Neuroethics|brain,ethics,policy,neuroscience
+NEURO150|Mental Health and the Brain|brain,behavior,health,neuroscience
+NEURO160|Neuroimaging Methods|brain,data,technology,analysis
+BIO100|Introduction to Biology|biology,science,cells,evolution
+BIO105|Genetics|biology,genetics,science,analysis
+BIO110|Evolutionary Biology|biology,evolution,science,history
+BIO120|Cell Biology|biology,cells,science,methods
+BIO130|Molecular Biology|biology,molecules,science,analysis
+BIO140|Ecology|biology,environment,evolution,science
+BIO150|Human Physiology|biology,body,health,science
+BIO160|Genomics|biology,data,genetics,analysis
+BIO170|Microbiology|biology,microbes,science,methods
+BIO180|Biochemistry|biology,chemistry,molecules,science
+ECON1010A|Intermediate Microeconomics|economics,markets,math,analysis
+ECON1010B|Intermediate Macroeconomics|economics,policy,analysis,math
+ECON1123|Econometrics|economics,statistics,data,analysis
+ECON1150|Behavioral Economics|economics,behavior,psychology,analysis
+ECON1200|Game Theory|economics,math,decision-making,analysis
+ECON1300|Economic Development|economics,policy,history,analysis
+ECON1400|Public Economics|economics,policy,government,analysis
+ECON1500|International Trade|economics,markets,policy,history
+ECON1600|Money and Banking|economics,finance,policy,markets
+ECON1700|Labor Economics|economics,work,policy,statistics
+EXPOS20|Expository Writing|writing,argument,communication,analysis
+ENG101|Academic Writing|writing,argument,communication,analysis
+ENG110|Creative Writing|writing,creativity,communication,storytelling
+ENG120|Science Writing|writing,science,communication,analysis
+ENG130|Writing for Public Audiences|writing,communication,policy,argument
+ENG140|Rhetoric and Persuasion|writing,argument,communication,analysis
+ENG150|Writing About Art and Culture|writing,art,culture,analysis
+HIST100|Introduction to World History|history,culture,analysis,writing
+HIST110|History of Science|history,science,culture,analysis
+HIST120|Ancient History|history,archaeology,culture,analysis
+HIST130|Environmental History|history,environment,culture,analysis
+HIST140|History of Medicine|history,science,health,culture
+HIST150|History of Technology|history,technology,culture,analysis
+HIST160|Silk Road History|history,culture,trade,archaeology
+PSY100|Introduction to Psychology|behavior,brain,science,analysis
+PSY110|Cognitive Psychology|behavior,cognition,brain,science
+PSY120|Social Psychology|behavior,society,science,analysis
+PSY130|Developmental Psychology|behavior,development,brain,science
+PSY140|Psychology of Decision Making|behavior,decision-making,analysis,science
+PHIL100|Introduction to Philosophy|philosophy,argument,ethics,writing
+PHIL110|Ethics|philosophy,ethics,argument,analysis
+PHIL120|Philosophy of Science|philosophy,science,analysis,argument
+PHIL130|Logic|philosophy,math,logic,analysis
+PHIL140|Political Philosophy|philosophy,policy,ethics,argument
+GOV100|Introduction to Political Science|politics,policy,government,analysis
+GOV110|American Government|politics,government,policy,history
+GOV120|Comparative Politics|politics,policy,culture,analysis
+GOV130|International Relations|politics,policy,history,analysis
+GOV140|Public Policy Analysis|policy,statistics,data,analysis
+DES100|Introduction to Design|design,creativity,visualization,communication
+DES110|User Experience Design|design,user experience,technology,analysis
+DES120|Graphic Design|design,visualization,art,communication
+DES130|Data Visualization Design|data,design,visualization,analysis
+DES140|Human-Computer Interaction|design,technology,user experience,programming
+ART100|Introduction to Studio Art|art,creativity,design,visualization
+ART110|Drawing|art,creativity,visualization,design
+ART120|Painting|art,creativity,color,design
+ART130|Photography|art,visualization,design,creativity
+ART140|Digital Media|art,technology,design,creativity
+MATH100|Calculus I|math,analysis,problem-solving,modeling
+MATH110|Linear Algebra|math,data,modeling,analysis
+MATH120|Multivariable Calculus|math,analysis,modeling,problem-solving
+MATH130|Discrete Mathematics|math,logic,algorithms,problem-solving
+MATH140|Mathematical Modeling|math,modeling,data,analysis

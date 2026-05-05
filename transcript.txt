@@ -1,0 +1,20 @@
+CS32|Data Structures and Algorithms|algorithms,data,programming,software
+ANTHRO101|Introduction to Archaeology|archaeology,history,methods,anthropology
+NEURO80|Neurobiology of Behavior|brain,behavior,neuroscience,biology
+STAT104|Data Analysis|statistics,data,analysis,math
+STAT110|Probability|statistics,data,math
+STAT111|Introduction to Statistical Inference|statistics,data,analysis,math
+ECON1010B|Intermediate Macroeconomics|economics,policy,analysis,math
+EXPOS20|Expository Writing|writing,argument,communication,analysis
+CS50|Introduction to Computer Science|programming,algorithms,data,problem-solving
+ANTHRO120|Human Evolution|anthropology,evolution,biology,history
+NEURO100|Foundations of Neuroscience|brain,neuroscience,biology,science
+BIO100|Introduction to Biology|biology,science,cells,evolution
+BIO105|Genetics|biology,genetics,science,analysis
+ECON1010A|Intermediate Microeconomics|economics,markets,math,analysis
+ENG120|Science Writing|writing,science,communication,analysis
+HIST110|History of Science|history,science,culture,analysis
+PSY100|Introduction to Psychology|behavior,brain,science,analysis
+MATH110|Linear Algebra|math,data,modeling,analysis
+DES100|Introduction to Design|design,creativity,visualization,communication
+PHIL120|Philosophy of Science|philosophy,science,analysis,argument
